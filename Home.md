@@ -15,11 +15,14 @@ Create the following files in Google App Script.
 
 ![Screenshot](images/divivue-0-1-file-layout.JPG)
 
-***
-
-Ensure the page names above are exactly the same
-Copy the Code from the latest release for each page into the Apps Scripts Editor
+Ensure the page names above are exactly the same.
 
 ***
 
-Deploy the WebApp, copy and save the long link to your favourites  
+Copy the Code from the latest release for each page into the Apps Scripts Editor.
+
+***
+
+Deploy the WebApp, copy and save the long link to your favourites.  
+
+![Screenshot](images/divivue-deploy.JPG)
