@@ -25,4 +25,4 @@ Copy the Code from the latest release for each page into the Apps Scripts Editor
 
 Deploy the WebApp, copy and save the long link to your favourites.  
 
-![Screenshot](images/divivue-deploy.JPG)
+![Screenshot](images/divivue-deploy.jpg)
