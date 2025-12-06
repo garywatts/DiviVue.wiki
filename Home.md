@@ -58,6 +58,9 @@ In C2 we will add our first share that we own using the same start date but we w
 
 Continue to do the dame in D2, E2 etc for each stock you own. 
 
+Your History Sheet should similar to below
+![Screenshot](images/divivue-history-sheet-example.jpg)
+
 Note If the stock is delisted there may not be data in GOOGLE FINANCE, (if you can suggest an alternate source of data we can manually add drop a note in the issues section) 
 
 I am also looking for an automated method to fill stock history. Earlier attempts with GOOGLEFINANCE from the Apps Script WebApp were unsuccessful on large ranges of data, which is why we are doing this manually this first time. If you think can help here successfully consider a pull request to improve Divivue for all. 
