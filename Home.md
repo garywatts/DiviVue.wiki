@@ -59,8 +59,8 @@ In C2 we will add our first share that we own using the same start date but we w
 
 Continue to do the dame in D2, E2 etc for each stock you own. 
 
-Your History Sheet should similar to below
-![Screenshot](images/divivue-history-sheet-example.jpg)
+Your History Sheet should similar to below.
+![History Sheet Example](https://raw.githubusercontent.com/garywatts/DiviVue.wiki/master/images/divivue-history-sheet-example.png)
 
 Note If the stock is delisted there may not be data in GOOGLE FINANCE, (if you can suggest an alternate source of data we can manually add drop a note in the issues section) 
 
@@ -74,7 +74,8 @@ Failure to clear the formulas and replace the cells with the values only will ca
 
 Back in the Apps Script editor select code.gs then select triggers (looks like an alarm clock) from the left sidebar. Create a daily trigger like below and choose a time before the start of trade. 
 
-![Screenshot](images/divivue-daily-trigger-example.jpg)
+![Daily Trigger Example](https://raw.githubusercontent.com/garywatts/DiviVue.wiki/master/images/divivue-daily-trigger-example.png)
+
 
 This will trigger the Function "updateHistorySheetDaily" to keep our history sheet up to date.
 
