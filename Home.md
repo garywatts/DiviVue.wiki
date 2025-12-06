@@ -41,10 +41,11 @@ This file has the various setup configuration that user may need to change. Curr
 
 We need to populate the history sheet for each stock you own to a date sometime before your first purchase. (I would backfill the data to a date before your first investment for all the stocks you have owned.)
 
-The fist row is the heading row and should look the following. replace STOCK A etc with the stock code of your choice ie: BHP, ANZ, RIO etc  
+The fist row is the heading row and should look the following. replace STOCK A etc with the stock code of your choice ie: BHP, ANZ, RIO etc.
+  
 A1 | Date | IOZ | STOCK A | STOCK B |
 
-in A2 we will add the following Function to prefill dates and IOZ historic pricing (we are using IOZ as a comparison metric similar to the ASX 200).
+In A2 we will add the following Function to prefill dates and IOZ historic pricing (we are using IOZ as a comparison metric similar to the ASX 200).
 
 =GOOGLEFINANCE("ASX:IOZ","price",DATE(2018,1,1),TODAY())
 
@@ -77,4 +78,4 @@ Back in the Apps Script editor select code.gs then select triggers (looks like a
 
 This will trigger the Function "updateHistorySheetDaily" to keep our history sheet up to date.
 
-the latest date of Historical is mentioned on the About Page of the DiviVue WebbApp in the Debug section.
+The latest date of Historical is mentioned on the About Page of the DiviVue WebbApp in the Debug section.
